@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 433" width="900" height="433" role="img" aria-labelledby="t d">
+<title id="t">Annual energy at 7 m depends on which measurement height it is extrapolated from</title><desc id="d">For each site, five dots show the 7 m annual energy estimated from the 20, 60, 100, 120 and 160 m series; a black tick marks their mean. Soet Water (coastal) averages about 6,000 kWh a year with a coefficient of variation near 10 percent. The two residential sites average about 3,000 kWh with coefficients of variation of 20 to 24 percent using a mean shear exponent. A time-varying exponent narrows the spread at the coastal site and shifts the residential estimates upward.</desc>
+<rect width="900" height="433" fill="#ffffff"/>
+
+<circle cx="268" cy="30" r="5" fill="#60646b" stroke="#ffffff" stroke-width="2"/>
+<text x="280.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >One source height (20–160 m)</text>
+<path d="M508 21 v18" stroke="#111111" stroke-width="2.5"/>
+<text x="520.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >Mean of the five</text>
+<text x="788.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Mean · CV</text>
+<text x="24.0" y="78.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Soet Water</text>
+<text x="24.0" y="96.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Coastal site</text>
+<text x="246.0" y="84.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Mean α</text>
+<path d="M262 80 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M602.7 80 H723.8" stroke="#257de0" stroke-width="2" opacity=".45"/>
+<circle cx="602.7" cy="80" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="656.4" cy="80" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="660.3" cy="80" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="701.5" cy="80" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="723.8" cy="80" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M668.9 69 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="84.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >6,008 · 11%</text>
+<text x="246.0" y="117.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Time-varying α</text>
+<path d="M262 113.47999999999999 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M609.7 113.47999999999999 H684.5" stroke="#257de0" stroke-width="2" opacity=".45"/>
+<circle cx="609.7" cy="113.47999999999999" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="653.5" cy="113.47999999999999" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="653.5" cy="113.47999999999999" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="674.5" cy="113.47999999999999" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="684.5" cy="113.47999999999999" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M655.1 102.47999999999999 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="117.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >5,804 · 7%</text>
+<text x="24.0" y="184.5" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Kirstenhof</text>
+<text x="24.0" y="202.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Residential site</text>
+<text x="246.0" y="190.5" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Mean α</text>
+<path d="M262 186.45999999999998 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M404.9 186.45999999999998 H527.9" stroke="#f47230" stroke-width="2" opacity=".45"/>
+<circle cx="404.9" cy="186.45999999999998" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="442.2" cy="186.45999999999998" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="441.8" cy="186.45999999999998" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="490.9" cy="186.45999999999998" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="527.9" cy="186.45999999999998" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M461.5 175.45999999999998 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="190.5" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >2,946 · 24%</text>
+<text x="246.0" y="223.9" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Time-varying α</text>
+<path d="M262 219.93999999999997 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M424.4 219.93999999999997 H548.3" stroke="#f47230" stroke-width="2" opacity=".45"/>
+<circle cx="424.4" cy="219.93999999999997" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="488.4" cy="219.93999999999997" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="488.4" cy="219.93999999999997" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="524.7" cy="219.93999999999997" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="548.3" cy="219.93999999999997" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M494.9 208.93999999999997 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="223.9" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >3,438 · 20%</text>
+<text x="24.0" y="290.9" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Maitland Garden Village</text>
+<text x="24.0" y="308.9" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Residential site</text>
+<text x="246.0" y="296.9" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Mean α</text>
+<path d="M262 292.91999999999996 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M411.5 292.91999999999996 H519.0" stroke="#00b894" stroke-width="2" opacity=".45"/>
+<circle cx="411.5" cy="292.91999999999996" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="455.0" cy="292.91999999999996" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="456.7" cy="292.91999999999996" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="488.9" cy="292.91999999999996" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="519.0" cy="292.91999999999996" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M466.2 281.91999999999996 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="296.9" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >3,015 · 20%</text>
+<text x="246.0" y="330.4" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Time-varying α</text>
+<path d="M262 326.4 H770" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M421.5 326.4 H541.5" stroke="#00b894" stroke-width="2" opacity=".45"/>
+<circle cx="421.5" cy="326.4" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="480.4" cy="326.4" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="480.4" cy="326.4" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="523.5" cy="326.4" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="541.5" cy="326.4" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M489.5 315.4 v22" stroke="#111111" stroke-width="2.5"/>
+<text x="788.0" y="330.4" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >3,358 · 20%</text>
+<text x="602.7" y="66.0" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#60646b" text-anchor="middle" font-weight="normal" >20 m</text>
+<text x="723.8" y="66.0" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#60646b" text-anchor="middle" font-weight="normal" >160 m</text>
+<path d="M262.0 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="262.0" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >0</text>
+<path d="M363.6 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="363.6" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >1,500</text>
+<path d="M465.2 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="465.2" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >3,000</text>
+<path d="M566.8 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="566.8" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >4,500</text>
+<path d="M668.4 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="668.4" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >6,000</text>
+<path d="M770.0 64 V369.38" stroke="#e3e4e5" stroke-width="1"/>
+<text x="770.0" y="389.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >7,500</text>
+<text x="516.0" y="415.4" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Annual energy production at 7 m (kWh/yr)</text>
+</svg>

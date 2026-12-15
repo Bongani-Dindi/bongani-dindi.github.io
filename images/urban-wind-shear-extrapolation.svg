@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-labelledby="t d">
+<title id="t">Extrapolating measured wind down to a 7 m rooftop turbine</title><desc id="d">Wind speed is known at 20, 60, 100, 120 and 160 m. A power-law shear profile carries each measurement down to the 7 m hub height of a rooftop turbine on a two-storey house. Case 1 uses one representative shear exponent per series; case 2 uses the exponent at every time step.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#111111"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60646b"/></marker></defs>
+<rect width="960" height="500" fill="#f7f7f5"/>
+<text x="30" y="34" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >SHEAR EXTRAPOLATION · NOT TO SCALE</text>
+<path d="M64 446 V70" stroke="#60646b" stroke-width="1"/>
+<path d="M59 84 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="88" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >160 m</text>
+<path d="M59 126 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="130" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >120 m</text>
+<path d="M59 154 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="158" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >100 m</text>
+<path d="M59 210 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="214" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >60 m</text>
+<path d="M59 284 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="288" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >20 m</text>
+<path d="M59 336 H64" stroke="#60646b" stroke-width="1"/>
+<text x="54" y="340" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" font-weight="bold" text-anchor="end" letter-spacing="0" >7 m</text>
+<path d="M30 446 H520" stroke="#111111" stroke-width="1.4"/>
+<path d="M120 446 V70" stroke="#111111" stroke-width="2"/>
+<path d="M120 120 L86 446 M120 120 L154 446" stroke="#c2c3c5" stroke-width="1"/>
+<circle cx="120" cy="284" r="5" fill="#111111"/>
+<path d="M128 284 H318.2" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
+<circle cx="120" cy="210" r="5" fill="#111111"/>
+<path d="M128 210 H352.8" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
+<circle cx="120" cy="154" r="5" fill="#111111"/>
+<path d="M128 154 H371.3" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
+<circle cx="120" cy="126" r="5" fill="#111111"/>
+<path d="M128 126 H378.4" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
+<circle cx="120" cy="84" r="5" fill="#111111"/>
+<path d="M128 84 H390.0" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M128 336 H290.9" stroke="#111111" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<polyline points="390.0,84 378.4,126 371.3,154 352.8,210 318.2,284 290.9,336" fill="none" stroke="#60646b" stroke-width="1.2" stroke-dasharray="2 4"/>
+<text x="404.0" y="88" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Measured profile</text>
+<text x="134" y="326" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Estimated at 7 m</text>
+<rect x="288.94951261251595" y="394" width="120" height="52" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<path d="M278.94951261251595 394 L314.94951261251595 380 H382.94951261251595 L418.94951261251595 394 Z" fill="#111111"/>
+<rect x="304.94951261251595" y="404" width="28" height="16" fill="none" stroke="#111111" stroke-width="1"/>
+<rect x="364.94951261251595" y="404" width="28" height="16" fill="none" stroke="#111111" stroke-width="1"/>
+<rect x="304.94951261251595" y="429" width="28" height="16" fill="none" stroke="#111111" stroke-width="1"/>
+<rect x="364.94951261251595" y="429" width="28" height="16" fill="none" stroke="#111111" stroke-width="1"/>
+<path d="M348.94951261251595 380 V356" stroke="#111111" stroke-width="2"/>
+<path d="M326.94951261251595 316 V356 M370.94951261251595 316 V356" stroke="#111111" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M326.94951261251595 323 H370.94951261251595 M326.94951261251595 349 H370.94951261251595 M348.94951261251595 316 V356" stroke="#111111" stroke-width="1.4"/>
+<text x="348.94951261251595" y="476" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#60646b" font-weight="normal" text-anchor="middle" letter-spacing="1.6" >TWO-STOREY HOUSE · 7 M HUB</text>
+<text x="120" y="476" font-family="Arial,Helvetica,sans-serif" font-size="10" fill="#60646b" font-weight="normal" text-anchor="middle" letter-spacing="1.6" >MEASUREMENT HEIGHTS</text>
+<path d="M540 60 V456" stroke="#c2c3c5" stroke-width="1"/>
+<text x="560" y="74" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >SHEAR EXPONENT FROM TWO HEIGHTS</text>
+<text x="560" y="108" font-family="Georgia,'Times New Roman',serif" font-size="19" fill="#111111" font-weight="normal" text-anchor="start" letter-spacing="0" >α = ln(<tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">1</tspan><tspan dy="-4"> / </tspan><tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">2</tspan><tspan dy="-4">) / ln(</tspan><tspan font-style="italic">z</tspan><tspan font-size="11" dy="4">1</tspan><tspan dy="-4"> / </tspan><tspan font-style="italic">z</tspan><tspan font-size="11" dy="4">2</tspan><tspan dy="-4">)</tspan></text>
+<text x="560" y="152" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >EXTRAPOLATION TO THE HUB</text>
+<text x="560" y="186" font-family="Georgia,'Times New Roman',serif" font-size="19" fill="#111111" font-weight="normal" text-anchor="start" letter-spacing="0" ><tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">7 m</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">ref</tspan><tspan dy="-4"> · (7 / </tspan><tspan font-style="italic">z</tspan><tspan font-size="11" dy="4">ref</tspan><tspan dy="-4">)</tspan><tspan font-size="12" dy="-9">α</tspan></text>
+<rect x="560" y="226" width="360" height="80" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<text x="576" y="256" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Case 1 · representative α</text>
+<text x="576" y="278" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >One mean exponent for each</text>
+<text x="576" y="295" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >site and source height</text>
+<rect x="560" y="324" width="360" height="80" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<text x="576" y="354" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Case 2 · time-varying α</text>
+<text x="576" y="376" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >A new exponent at every</text>
+<text x="576" y="393" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >time step of the series</text>
+<text x="560" y="440" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Consistency check: every source height should</text>
+<text x="560" y="458" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >give the same 7 m energy yield.</text>
+</svg>
