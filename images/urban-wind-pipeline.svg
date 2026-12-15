@@ -6,8 +6,8 @@
 <rect x="30" y="64" width="204" height="124" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="46" y="90" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >01</text>
 <text x="46" y="120" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Wind data</text>
-<text x="46" y="148" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >WRF model time series</text>
-<text x="46" y="167" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >3 Cape Town sites, 20–160 m</text>
+<text x="46" y="148" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >WRF time series, 20–160 m</text>
+<text x="46" y="167" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Coastal, residential, industrial</text>
 <rect x="262" y="64" width="204" height="124" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="278" y="90" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >02</text>
 <text x="278" y="120" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Shear extrapolation</text>
@@ -27,21 +27,21 @@
 <text x="46" y="278" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >05</text>
 <text x="46" y="308" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Power curve</text>
 <text x="46" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Parametric Cp–λ model</text>
-<text x="46" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >2 kW VAWT, 5 m² rotor area</text>
+<text x="46" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >2 kW VAWT, 2 m rotor</text>
 <rect x="262" y="252" width="204" height="124" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="278" y="278" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >06</text>
 <text x="278" y="308" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Energy yield</text>
-<text x="278" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >AEP from time series &amp; Weibull</text>
+<text x="278" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Net AEP after losses</text>
 <text x="278" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Capacity factor, demand share</text>
 <rect x="494" y="252" width="204" height="124" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="510" y="278" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >07</text>
 <text x="510" y="308" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Uncertainty</text>
-<text x="510" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Source height, Monte Carlo</text>
-<text x="510" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >OAT, Sobol &amp; ANOVA</text>
-<rect x="726" y="252" width="204" height="124" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="510" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Shear &amp; reference height</text>
+<text x="510" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >9 turbulence models, ANOVA</text>
+<rect x="726" y="252" width="204" height="124" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="742" y="278" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >08</text>
 <text x="742" y="308" font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Economics</text>
-<text x="742" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Revenue &amp; discounted LCOE</text>
+<text x="742" y="336" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Discounted LCOE (R/kWh)</text>
 <text x="742" y="355" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Target-LCOE design envelope</text>
 <path d="M237 126.0 H258" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
 <path d="M469 126.0 H490" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
@@ -50,8 +50,5 @@
 <path d="M469 314.0 H490" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
 <path d="M701 314.0 H722" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
 <path d="M828.0 190 V220.0 H132.0 V248" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
-<rect x="30" y="398" width="22" height="12" fill="#fff" stroke="#111111" stroke-width="1.2"/>
-<text x="60" y="408" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Results shown on this page</text>
-<rect x="250" y="398" width="22" height="12" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
-<text x="280" y="408" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Framework built; results not yet published</text>
+<text x="30" y="408" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Every stage has results on this page, from one recorded notebook run (run_01, April 2026).</text>
 </svg>

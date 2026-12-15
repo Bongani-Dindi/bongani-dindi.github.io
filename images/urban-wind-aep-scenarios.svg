@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d">
+<title id="t">Net annual energy at 7 m under different shear assumptions</title><desc id="d">For each site, three rows show the 10th, 50th and 90th percentile of the shear exponent. Each row has five dots, one per reference height (20 to 160 m). Soet Water (coastal) gives 1,463 to 3,733 kWh a year; Rondebosch (residential) 208 to 2,449; Epping Industria (industrial) 113 to 2,155. Moving between shear percentiles shifts the estimate far more than changing the reference height, except in the high-shear case.</desc>
+<rect width="900" height="500" fill="#ffffff"/>
+<circle cx="268" cy="32" r="5" fill="#60646b" stroke="#ffffff" stroke-width="2"/>
+<text x="280.0" y="36.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >One reference height (20–160 m)</text>
+<text x="778.0" y="36.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Range (kWh/yr)</text>
+<text x="24.0" y="90.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Soet Water</text>
+<text x="24.0" y="108.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Coastal site</text>
+<text x="246.0" y="90.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Low shear · P10</text>
+<path d="M262 86 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M657.0 86 H726.8" stroke="#257de0" stroke-width="2" opacity=".45"/>
+<circle cx="657.0" cy="86" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="719.3" cy="86" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="726.8" cy="86" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="724.8" cy="86" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="719.0" cy="86" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="90.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >3,173–3,733</text>
+<text x="246.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Median shear · P50</text>
+<path d="M262 118 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M598.7 118 H619.5" stroke="#257de0" stroke-width="2" opacity=".45"/>
+<circle cx="598.7" cy="118" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="619.5" cy="118" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="618.3" cy="118" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="615.5" cy="118" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="606.8" cy="118" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="122.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >2,704–2,872</text>
+<text x="246.0" y="154.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >High shear · P90</text>
+<path d="M262 150 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M444.2 150 H538.1" stroke="#257de0" stroke-width="2" opacity=".45"/>
+<circle cx="538.1" cy="150" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="498.5" cy="150" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="473.1" cy="150" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="462.8" cy="150" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="444.2" cy="150" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="154.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >1,463–2,218</text>
+<text x="24.0" y="216.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Rondebosch</text>
+<text x="24.0" y="234.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Residential site</text>
+<text x="246.0" y="216.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Low shear · P10</text>
+<path d="M262 212 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M421.7 212 H566.9" stroke="#f47230" stroke-width="2" opacity=".45"/>
+<circle cx="421.7" cy="212" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="507.6" cy="212" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="542.4" cy="212" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="553.6" cy="212" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="566.9" cy="212" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="216.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >1,283–2,449</text>
+<text x="246.0" y="248.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Median shear · P50</text>
+<path d="M262 244 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M376.4 244 H393.6" stroke="#f47230" stroke-width="2" opacity=".45"/>
+<circle cx="376.4" cy="244" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="392.8" cy="244" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="393.6" cy="244" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="393.2" cy="244" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="390.6" cy="244" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="248.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >919–1,057</text>
+<text x="246.0" y="280.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >High shear · P90</text>
+<path d="M262 276 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M287.9 276 H330.5" stroke="#f47230" stroke-width="2" opacity=".45"/>
+<circle cx="330.5" cy="276" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="306.8" cy="276" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="296.3" cy="276" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="292.9" cy="276" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="287.9" cy="276" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="280.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >208–550</text>
+<text x="24.0" y="342.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Epping Industria</text>
+<text x="24.0" y="360.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Industrial site</text>
+<text x="246.0" y="342.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Low shear · P10</text>
+<path d="M262 338 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M398.1 338 H530.3" stroke="#00b894" stroke-width="2" opacity=".45"/>
+<circle cx="398.1" cy="338" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="475.7" cy="338" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="508.6" cy="338" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="518.8" cy="338" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="530.3" cy="338" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="342.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >1,093–2,155</text>
+<text x="246.0" y="374.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >Median shear · P50</text>
+<path d="M262 370 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M360.7 370 H381.0" stroke="#00b894" stroke-width="2" opacity=".45"/>
+<circle cx="360.7" cy="370" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="378.4" cy="370" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="380.9" cy="370" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="381.0" cy="370" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="378.9" cy="370" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="374.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >793–956</text>
+<text x="246.0" y="406.0" font-family="Arial,Helvetica,sans-serif" font-size="12.5" fill="#3e4248" text-anchor="end" font-weight="normal" >High shear · P90</text>
+<path d="M262 402 H760" stroke="#e3e4e5" stroke-width="1"/>
+<path d="M276.0 402 H312.3" stroke="#00b894" stroke-width="2" opacity=".45"/>
+<circle cx="312.3" cy="402" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="290.2" cy="402" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="282.1" cy="402" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="279.6" cy="402" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="276.0" cy="402" r="5.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="778.0" y="406.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#111111" text-anchor="start" font-weight="normal" >113–404</text>
+<path d="M262.0 70 V436" stroke="#e3e4e5" stroke-width="1"/>
+<text x="262.0" y="456.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >0</text>
+<path d="M386.5 70 V436" stroke="#e3e4e5" stroke-width="1"/>
+<text x="386.5" y="456.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >1,000</text>
+<path d="M511.0 70 V436" stroke="#e3e4e5" stroke-width="1"/>
+<text x="511.0" y="456.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >2,000</text>
+<path d="M635.5 70 V436" stroke="#e3e4e5" stroke-width="1"/>
+<text x="635.5" y="456.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >3,000</text>
+<path d="M760.0 70 V436" stroke="#e3e4e5" stroke-width="1"/>
+<text x="760.0" y="456.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >4,000</text>
+<text x="511.0" y="482.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Net annual energy at 7 m (kWh/yr), 2 kW turbine</text>
+</svg>

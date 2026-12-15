@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" role="img" aria-labelledby="t d">
-<title id="t">Share of a 9,000 kWh household demand met by the rooftop turbine</title><desc id="d">Using the 60 m series and a mean shear exponent, the 2 kW rooftop turbine would produce 5,823 kWh a year at Soet Water (65 percent of a 750 kWh-per-month household), 2,661 kWh at Kirstenhof (30 percent) and 2,849 kWh at Maitland Garden Village (32 percent).</desc>
+<title id="t">Share of a 9,000 kWh household demand met by the rooftop turbine</title><desc id="d">With median shear from the 60 m series, the 2 kW rooftop turbine would produce 2,872 kWh a year at Soet Water (32 percent of a 750 kWh-per-month household), 1,050 kWh at Rondebosch (12 percent) and 935 kWh at Epping Industria (10 percent).</desc>
 <rect width="900" height="302" fill="#ffffff"/>
 <text x="24.0" y="86.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Soet Water</text>
-<text x="24.0" y="104.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >5,823 kWh/yr</text>
-<path d="M262 77.0 H571.3 a4 4 0 0 1 4 4 V95.0 a4 4 0 0 1 -4 4 H262 Z" fill="#257de0"/>
-<text x="585.3" y="93.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >65%</text>
-<text x="24.0" y="144.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Kirstenhof</text>
-<text x="24.0" y="162.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >2,661 kWh/yr</text>
-<path d="M262 135.0 H401.1 a4 4 0 0 1 4 4 V153.0 a4 4 0 0 1 -4 4 H262 Z" fill="#f47230"/>
-<text x="415.1" y="151.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >30%</text>
-<text x="24.0" y="202.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Maitland Garden Village</text>
-<text x="24.0" y="220.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >2,849 kWh/yr</text>
-<path d="M262 193.0 H411.3 a4 4 0 0 1 4 4 V211.0 a4 4 0 0 1 -4 4 H262 Z" fill="#00b894"/>
-<text x="425.3" y="209.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >32%</text>
+<text x="24.0" y="104.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >2,872 kWh/yr</text>
+<path d="M262 77.0 H412.5 a4 4 0 0 1 4 4 V95.0 a4 4 0 0 1 -4 4 H262 Z" fill="#257de0"/>
+<text x="426.5" y="93.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >32%</text>
+<text x="24.0" y="144.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Rondebosch</text>
+<text x="24.0" y="162.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >1,050 kWh/yr</text>
+<path d="M262 135.0 H314.5 a4 4 0 0 1 4 4 V153.0 a4 4 0 0 1 -4 4 H262 Z" fill="#f47230"/>
+<text x="328.5" y="151.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >12%</text>
+<text x="24.0" y="202.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >Epping Industria</text>
+<text x="24.0" y="220.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >935 kWh/yr</text>
+<path d="M262 193.0 H308.3 a4 4 0 0 1 4 4 V211.0 a4 4 0 0 1 -4 4 H262 Z" fill="#00b894"/>
+<text x="322.3" y="209.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >10%</text>
 <path d="M262 64 V238" stroke="#60646b" stroke-width="1"/>
 <path d="M262.0 238 v5" stroke="#60646b" stroke-width="1"/>
 <text x="262.0" y="260.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >0</text>
@@ -26,7 +26,7 @@
 <text x="692.4" y="260.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >8,000</text>
 <path d="M800.0 238 v5" stroke="#60646b" stroke-width="1"/>
 <text x="800.0" y="260.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >10,000</text>
-<text x="531.0" y="286.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Annual energy at 7 m, from the 60 m series (kWh/yr)</text>
+<text x="531.0" y="286.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Net annual energy at 7 m, median shear from 60 m (kWh/yr)</text>
 <path d="M746.2 50 V238" stroke="#60646b" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="746.2" y="42.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" text-anchor="middle" font-weight="normal" >Household demand · 9,000 kWh/yr</text>
 </svg>
