@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d">
+<title id="t">Mean wind speed against height at three Cape Town sites, 2019</title><desc id="d">Wind speed increases with height at every site. Soet Water (coastal) is fastest at every height, from 7.8 m/s at 20 m to 9.8 m/s at 160 m. Kirstenhof and Maitland Garden Village (residential) are almost identical, from about 5.7 m/s at 20 m to 8.3–8.6 m/s at 160 m. The turbine hub is at 7 m, below every measured height.</desc>
+<rect width="900" height="470" fill="#ffffff"/>
+<circle cx="84" cy="30" r="5" fill="#257de0"/>
+<text x="96.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >Soet Water (coastal)</text>
+<circle cx="252.0" cy="30" r="5" fill="#f47230"/>
+<text x="264.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >Kirstenhof (residential)</text>
+<circle cx="448.4" cy="30" r="5" fill="#00b894"/>
+<text x="460.4" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal" >Maitland Garden Village (residential)</text>
+<path d="M78 410.0 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="414.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >0 m</text>
+<path d="M78 370.5 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="374.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >20 m</text>
+<path d="M78 291.4 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="295.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >60 m</text>
+<path d="M78 212.4 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="216.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >100 m</text>
+<path d="M78 172.8 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="176.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >120 m</text>
+<path d="M78 93.8 H860" stroke="#e3e4e5" stroke-width="1"/>
+<text x="68.0" y="97.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal" >160 m</text>
+<path d="M78.0 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="78.0" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >5</text>
+<path d="M220.2 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="220.2" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >6</text>
+<path d="M362.4 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="362.4" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >7</text>
+<path d="M504.5 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="504.5" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >8</text>
+<path d="M646.7 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="646.7" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >9</text>
+<path d="M788.9 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="788.9" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >10</text>
+<text x="469.0" y="458.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Mean wind speed (m/s)</text>
+<text x="14.0" y="56.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal" >Height above ground</text>
+<path d="M78 396.2 H860" stroke="#60646b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="860.0" y="389.2" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" text-anchor="end" font-weight="normal" >Rooftop hub · 7 m (no measurement)</text>
+<path d="M475.7 370.5 L659.4 291.4 L727.1 212.4 L746.0 172.8 L765.2 93.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="475.7" cy="370.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="659.4" cy="291.4" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="727.1" cy="212.4" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="746.0" cy="172.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="765.2" cy="93.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M172.4 370.5 L411.3 291.4 L511.8 212.4 L543.9 172.8 L585.2 93.8" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="172.4" cy="370.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="411.3" cy="291.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="511.8" cy="212.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="543.9" cy="172.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="585.2" cy="93.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M175.4 370.5 L392.1 291.4 L479.2 212.4 L508.0 172.8 L546.3 93.8" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="175.4" cy="370.5" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="392.1" cy="291.4" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="479.2" cy="212.4" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="508.0" cy="172.8" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="546.3" cy="93.8" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="775.2" y="97.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal" >9.8</text>
+<text x="485.7" y="374.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal" >7.8</text>
+<text x="595.2" y="97.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal" >8.6</text>
+<text x="536.3" y="97.8" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="end" font-weight="normal" >8.3</text>
+<text x="162.4" y="374.5" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="end" font-weight="normal" >5.7</text>
+</svg>

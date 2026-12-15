@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban rooftop wind energy (Project W) – Bongani Dindi</title>
+  <meta name="description" content="Project W: a feasibility study of small vertical-axis wind turbines on Cape Town homes, from multi-height wind data to energy yield, uncertainty and cost. Summary, method, results, learning and deliverables.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Urban rooftop wind energy (Project W) – Bongani Dindi">
+  <meta property="og:description" content="How much energy could a rooftop wind turbine produce in Cape Town, and how sure can we be? Multi-height wind data, shear extrapolation, energy yield and uncertainty.">
+  <meta property="og:url" content="https://bongani-dindi.github.io/projects/urban_wind.html">
+  <meta property="og:image" content="https://bongani-dindi.github.io/images/urban-wind-rooftop-vawt.webp">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><strong>Bongani Dindi</strong><br><small>Mechanical Engineering • UCT ’26</small></a>
+      <div class="nav-links"><a href="../index.html#projects" aria-current="true">Projects</a><a href="../updates.html">Updates</a><a href="../about.html">About me</a><a href="../index.html#skills">Skills</a><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a></div>
+    </nav>
+  </div></header>
+  <main class="container" id="main" tabindex="-1">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#projects">All projects</a><span aria-hidden="true">/</span><span aria-current="page">Urban rooftop wind energy</span></nav>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Project notebook 05 · Project W · Energy &amp; software</p>
+      <div class="hero-grid"><div>
+        <h1 id="page-title">Urban rooftop wind energy</h1><p class="lead">How much electricity could a small vertical-axis wind turbine on a Cape Town home produce, and how far can that estimate be trusted? A study from multi-height wind data to energy yield, uncertainty and cost.</p><span class="status">Research &amp; analysis</span>
+        <span class="reviewed">Notebook updated <time datetime="2026-12-15">15 December 2026</time></span>
+      </div><figure><a href="../images/urban-wind-rooftop-vawt.webp" target="_blank" rel="noopener" aria-label="Open the rooftop wind turbine illustration at full size in a new tab"><img src="../images/urban-wind-rooftop-vawt.webp" width="1672" height="941" alt="Illustration of a helical vertical-axis wind turbine on the roof of a two-storey Cape Town house, with Table Mountain behind and wind streamlines that lengthen with height" decoding="async" fetchpriority="high"></a><figcaption>Concept illustration: a rooftop turbine at about 7 m sits low in the wind profile, where the wind is slower and more disturbed by buildings.</figcaption></figure></div>
+      <dl class="project-facts"><div><dt>My role</dt><dd>Data analysis, wind &amp; turbine modelling, uncertainty quantification</dd></div><div><dt>Tools &amp; methods</dt><dd>Python, pandas, SciPy, statsmodels, Monte Carlo &amp; sensitivity analysis</dd></div><div><dt>Current focus</dt><dd>Uncertainty propagation &amp; target-LCOE feasibility</dd></div></dl>
+    </section>
+    <nav class="contents" aria-label="On this page"><span class="meta-label">On this page</span><ul><li><a href="#overview">The project</a></li><li><a href="#results">Results at a glance</a></li><li><a href="#method">Method</a></li><li><a href="#wind-resource">Wind resource</a></li><li><a href="#energy-yield">Energy yield</a></li><li><a href="#uncertainty">Uncertainty &amp; cost</a></li><li><a href="#technical-learning">Technical learning</a></li><li><a href="#soft-skills">Soft skills</a></li><li><a href="#progress-log">Detailed updates</a></li><li><a href="#deliverables">Deliverables</a></li></ul></nav>
+
+    <section class="chapter" id="overview" aria-labelledby="overview-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="overview-title">The project</h2></div>
+      <div class="chapter-body">
+        <p>Small wind turbines on houses are an appealing idea, but many urban installations produce far less than expected. Wind slows and becomes more turbulent close to buildings, and wind data is rarely measured at roof height. Project W asks whether a small vertical-axis wind turbine (VAWT) on a two-storey Cape Town house is technically and economically worthwhile, and how much of the answer depends on modelling choices.</p>
+        <p>I built a Python workflow that starts from modelled wind time series at five heights (20–160 m) and carries them through every step to cost: extrapolating the wind down to a 7 m rooftop hub, fitting wind-speed distributions, modelling turbulence and the turbine power curve, estimating annual energy production (AEP), and propagating uncertainty into revenue and the levelised cost of energy (LCOE). Results are recorded for one coastal site (Soet Water) and two residential sites (Kirstenhof and Maitland Garden Village). The uncertainty and economics tools are built; their results are not yet published here.</p>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-pipeline.svg" target="_blank" rel="noopener" aria-label="Open the analysis pipeline diagram at full size in a new tab"><img src="../images/urban-wind-pipeline.svg" width="960" height="430" alt="Eight-stage pipeline: wind data, shear extrapolation, wind distribution, turbulence, power curve, energy yield, uncertainty and economics. The economics stage is dashed because its results are not yet published." loading="lazy" decoding="async"></a>
+          <figcaption><strong>The analysis pipeline</strong>Each stage feeds the next, so an assumption made early (for example, the shear exponent) reaches all the way to energy and cost.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project-views" id="results" aria-labelledby="results-title">
+      <h2 id="results-title">Results at a glance</h2>
+      <p>Modelled for a 2 kW turbine with a 5 m² rotor area at a 7 m hub, using the 2019 wind series. These are model estimates, not measured turbine output; the limits are set out under <a href="#energy-yield">Energy yield</a>.</p>
+      <dl class="stat-grid">
+        <div><dt>Coastal against residential</dt><dd><span class="stat-value">≈ 2×</span>Mean 7 m AEP of 6,008 kWh/yr at Soet Water, against 2,946 and 3,015 kWh/yr at the residential sites.</dd></div>
+        <div><dt>Share of household demand</dt><dd><span class="stat-value">65%</span>Of a 750 kWh-per-month home at the coastal site (from the 60 m series), against 30–32% at the residential sites.</dd></div>
+        <div><dt>Sensitivity to source height</dt><dd><span class="stat-value">11% · 20–24%</span>Coefficient of variation of 7 m AEP across source heights: coastal against residential.</dd></div>
+        <div><dt>Weibull distribution fit</dt><dd><span class="stat-value">R² 0.91–0.96</span>Yet Kolmogorov–Smirnov and χ² tests reject the Weibull shape at every site and height (p &lt; 10⁻⁶).</dd></div>
+      </dl>
+    </section>
+
+    <section class="chapter" id="method" aria-labelledby="method-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="method-title">Method</h2></div>
+      <div class="chapter-body">
+        <p><strong>Wind data.</strong> The inputs are WRF mesoscale-model time series of wind speed at 20, 60, 100, 120 and 160 m, with 2 m air temperature, for sites around Cape Town. The results on this page use the 2019 series at 30-minute resolution, interpolated in time where needed, for one coastal and two residential sites.</p>
+        <p><strong>From mast height to roof height.</strong> No series exists at 7 m, so every height is extrapolated down with a power-law shear profile. I compared two treatments of the shear exponent α: one representative value for each series (Case 1), and a new value at every time step (Case 2). If the extrapolation were reliable, all five source heights would give the same 7 m answer; how far they disagree is a direct measure of extrapolation uncertainty.</p>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-shear-extrapolation.svg" target="_blank" rel="noopener" aria-label="Open the shear extrapolation diagram at full size in a new tab"><img src="../images/urban-wind-shear-extrapolation.svg" width="960" height="500" alt="Diagram of a measurement mast with wind arrows at 20, 60, 100, 120 and 160 m that lengthen with height, extrapolated down to an estimated speed at 7 m for a turbine on a two-storey house. The shear exponent and extrapolation equations are shown with the two cases: a representative exponent and a time-varying exponent." loading="lazy" decoding="async"></a>
+          <figcaption><strong>Shear extrapolation to the rooftop</strong>Each measured height is carried down to 7 m with a power law. Five starting heights should agree; the spread between them is part of the uncertainty.</figcaption>
+        </figure>
+        <p><strong>Turbine and energy.</strong> The turbine is a 2 kW machine with a 5 m² rotor area. Its power curve comes from a parametric power-coefficient and tip-speed-ratio model (Dai et al., 2016), smoothed for turbulence with the IEC 61400-1 normal turbulence model (I<sub>ref</sub> = 0.16), with cut-in at 1 m/s and cut-out at 20 m/s. AEP is calculated directly from the extrapolated time series and, for comparison, from a Weibull fit, with air density from the modelled 2 m air temperature. Capacity factor and the share of a 9,000 kWh/yr household demand (750 kWh a month) put the numbers in context.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="wind-resource" aria-labelledby="wind-resource-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="wind-resource-title">Wind resource</h2></div>
+      <div class="chapter-body">
+        <p>The coastal site is windier at every height, and the gap is widest near the ground: at 20 m, Soet Water averages 7.8 m/s against 5.7 m/s at both residential sites. The residential profiles also climb more steeply, which is the signature of rougher, built-up terrain and is what makes extrapolating down to a rooftop harder there.</p>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-speed-profile.svg" target="_blank" rel="noopener" aria-label="Open the wind speed profile chart at full size in a new tab"><img src="../images/urban-wind-speed-profile.svg" width="900" height="470" alt="Line chart of mean wind speed against height. Soet Water rises from 7.8 m/s at 20 m to 9.8 m/s at 160 m. Kirstenhof and Maitland Garden Village both start near 5.7 m/s at 20 m and reach 8.6 and 8.3 m/s at 160 m. A dashed line marks the 7 m hub, below all measurements." loading="lazy" decoding="async"></a>
+          <figcaption><strong>Mean wind speed against height, 2019</strong>The rooftop hub at 7 m lies below every measured height, so its wind speed must be estimated. Values are in the table below.</figcaption>
+        </figure>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-weibull-fit-60m.webp" target="_blank" rel="noopener" aria-label="Open the Weibull fit histograms at full size in a new tab"><img src="../images/urban-wind-weibull-fit-60m.webp" width="1800" height="916" alt="Two histograms of 60 m wind speed with fitted Weibull curves. Top: Soet Water, scale 10.43 m/s and shape 2.06. Bottom: Kirstenhof, scale 8.89 m/s and shape 2.24. The curves follow the overall shape but miss the bin-to-bin pattern, especially in the upper tail." loading="lazy" decoding="async"></a>
+          <figcaption><strong>Weibull fits at 60 m: Soet Water (top) and Kirstenhof (bottom)</strong>Original output from the analysis notebook. The fitted curves (Soet Water: scale 10.43 m/s, shape 2.06; Kirstenhof: 8.89 m/s, 2.24) follow the bulk of the data but not its detail. Select the image to view it at full size.</figcaption>
+        </figure>
+        <div class="table-wrap" role="region" aria-label="Wind resource by site" tabindex="0"><table class="data-table"><caption>Wind resource and Weibull fit quality by site, 2019. Power density from the Weibull fit with temperature-dependent air density.</caption><thead><tr><th scope="col">Site</th><th scope="col" class="num">Mean speed 20 m</th><th scope="col" class="num">60 m</th><th scope="col" class="num">160 m</th><th scope="col" class="num">Power density 60 m</th><th scope="col" class="num">Weibull R²</th><th scope="col" class="num">Largest KS p-value</th></tr></thead><tbody>
+          <tr><th scope="row">Soet Water (coastal)</th><td class="num">7.8 m/s</td><td class="num">9.1 m/s</td><td class="num">9.8 m/s</td><td class="num">0.82 kW/m²</td><td class="num">0.951–0.959</td><td class="num">2.0 × 10⁻⁷</td></tr>
+          <tr><th scope="row">Kirstenhof (residential)</th><td class="num">5.7 m/s</td><td class="num">7.3 m/s</td><td class="num">8.6 m/s</td><td class="num">0.43 kW/m²</td><td class="num">0.911–0.945</td><td class="num">9.8 × 10⁻¹¹</td></tr>
+          <tr><th scope="row">Maitland Garden Village (residential)</th><td class="num">5.7 m/s</td><td class="num">7.2 m/s</td><td class="num">8.3 m/s</td><td class="num">0.40 kW/m²</td><td class="num">0.937–0.944</td><td class="num">9.6 × 10⁻¹¹</td></tr>
+        </tbody></table></div>
+        <p>The Weibull fits correlate well with the data (R² 0.91–0.96), but goodness-of-fit tests reject them everywhere. The probability plots show where: the fit under-represents the high-wind tail. Because power scales with the cube of wind speed, I used the measured time series rather than the fitted distribution as the primary basis for energy yield.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="energy-yield" aria-labelledby="energy-yield-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="energy-yield-title">Power curve &amp; energy yield</h2></div>
+      <div class="chapter-body">
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-power-curve.webp" target="_blank" rel="noopener" aria-label="Open the turbine power curve at full size in a new tab"><img src="../images/urban-wind-power-curve.webp" width="1189" height="690" alt="Turbine power curve for a 2 kW, 2.52 m rotor. The raw curve plateaus at about 1.85 kW; the IEC-turbulence curve gives slightly more power below about 9 m/s and plateaus lower at about 1.72 kW, with cut-out at 20 m/s." loading="lazy" decoding="async"></a>
+          <figcaption><strong>Power curve with and without turbulence smoothing</strong>Original output from the analysis notebook: 2 kW rated power, 2.52 m equivalent rotor diameter (5 m² rotor area). Turbulence adds a little power at low wind speeds and removes some near rated power.</figcaption>
+        </figure>
+        <p>Extrapolated to 7 m, the coastal site produces about twice the energy of either residential site. But the answer also depends on which measured height it starts from: extrapolating from 160 m rather than 20 m raises the 7 m estimate by 36% at Soet Water and by 86% at Kirstenhof.</p>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-aep-source-height.svg" target="_blank" rel="noopener" aria-label="Open the energy yield by source height chart at full size in a new tab"><img src="../images/urban-wind-aep-source-height.svg" width="900" height="433" alt="Dot chart of 7 m annual energy production estimated from each of five source heights, for each site and shear case. Soet Water: mean 6,008 kWh/yr with 11 percent coefficient of variation using a mean exponent, and 5,804 kWh/yr with 7 percent using a time-varying exponent. Kirstenhof: 2,946 kWh/yr, 24 percent, and 3,438 kWh/yr, 20 percent. Maitland Garden Village: 3,015 kWh/yr, 20 percent, and 3,358 kWh/yr, 20 percent." loading="lazy" decoding="async"></a>
+          <figcaption><strong>7 m energy yield from each source height</strong>Each dot is one source height; the black tick is their mean, with the coefficient of variation on the right. A time-varying exponent narrows the spread at Soet Water and Kirstenhof and raises the residential estimates by 11–17%.</figcaption>
+        </figure>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-demand-share.svg" target="_blank" rel="noopener" aria-label="Open the household demand share chart at full size in a new tab"><img src="../images/urban-wind-demand-share.svg" width="900" height="302" alt="Bar chart of annual energy at 7 m from the 60 m series against a 9,000 kWh household demand: Soet Water 5,823 kWh, 65 percent; Kirstenhof 2,661 kWh, 30 percent; Maitland Garden Village 2,849 kWh, 32 percent." loading="lazy" decoding="async"></a>
+          <figcaption><strong>Against a household’s demand</strong>Annual energy from the 60 m series, with a representative shear exponent, compared with a home using 750 kWh a month.</figcaption>
+        </figure>
+        <div class="table-wrap" role="region" aria-label="Energy yield and source-height sensitivity by site" tabindex="0"><table class="data-table"><caption>7 m energy yield by site. Case 1 statistics are from the notebook; Case 2 statistics are computed from its recorded per-height values with the same definitions. CV is the coefficient of variation across the five source heights; range is (max − min) ÷ mean.</caption><thead><tr><th scope="col">Site</th><th scope="col" class="num">Mean AEP, case 1</th><th scope="col" class="num">CV</th><th scope="col" class="num">Range</th><th scope="col" class="num">Mean AEP, case 2</th><th scope="col" class="num">CV</th><th scope="col" class="num">Capacity factor (60 m)</th></tr></thead><tbody>
+          <tr><th scope="row">Soet Water</th><td class="num">6,008 kWh</td><td class="num">11.5%</td><td class="num">29.8%</td><td class="num">5,804 kWh</td><td class="num">7.3%</td><td class="num">33.2%</td></tr>
+          <tr><th scope="row">Kirstenhof</th><td class="num">2,946 kWh</td><td class="num">24.1%</td><td class="num">61.6%</td><td class="num">3,438 kWh</td><td class="num">20.1%</td><td class="num">15.2%</td></tr>
+          <tr><th scope="row">Maitland Garden Village</th><td class="num">3,015 kWh</td><td class="num">19.8%</td><td class="num">52.6%</td><td class="num">3,358 kWh</td><td class="num">20.5%</td><td class="num">16.3%</td></tr>
+        </tbody></table></div>
+        <details>
+          <summary>Show every source height</summary>
+          <div class="table-wrap" role="region" aria-label="Energy yield for every site and source height" tabindex="0"><table class="data-table"><caption>Annual energy at 7 m (kWh/yr) from each source height. α is the mean shear exponent used in case 1. “Weibull gap” is the difference between Weibull-based and time-series AEP.</caption><thead><tr><th scope="col">Site · source</th><th scope="col" class="num">α</th><th scope="col" class="num">Case 1 AEP</th><th scope="col" class="num">Weibull gap</th><th scope="col" class="num">Case 2 AEP</th><th scope="col" class="num">Weibull gap</th></tr></thead><tbody>
+            <tr><th scope="row">Soet Water · 20 m</th><td class="num">0.12</td><td class="num">5,030</td><td class="num">2.2%</td><td class="num">5,134</td><td class="num">1.1%</td></tr>
+            <tr><th scope="row">Soet Water · 60 m</th><td class="num">0.09</td><td class="num">5,823</td><td class="num">2.9%</td><td class="num">5,780</td><td class="num">1.0%</td></tr>
+            <tr><th scope="row">Soet Water · 100 m</th><td class="num">0.09</td><td class="num">5,881</td><td class="num">3.2%</td><td class="num">5,780</td><td class="num">1.0%</td></tr>
+            <tr><th scope="row">Soet Water · 120 m</th><td class="num">0.06</td><td class="num">6,489</td><td class="num">3.8%</td><td class="num">6,090</td><td class="num">0.7%</td></tr>
+            <tr><th scope="row">Soet Water · 160 m</th><td class="num">0.04</td><td class="num">6,817</td><td class="num">3.6%</td><td class="num">6,237</td><td class="num">0.2%</td></tr>
+            <tr><th scope="row">Kirstenhof · 20 m</th><td class="num">0.23</td><td class="num">2,109</td><td class="num">1.5%</td><td class="num">2,398</td><td class="num">1.6%</td></tr>
+            <tr><th scope="row">Kirstenhof · 60 m</th><td class="num">0.18</td><td class="num">2,661</td><td class="num">1.9%</td><td class="num">3,343</td><td class="num">5.3%</td></tr>
+            <tr><th scope="row">Kirstenhof · 100 m</th><td class="num">0.18</td><td class="num">2,655</td><td class="num">1.8%</td><td class="num">3,343</td><td class="num">5.3%</td></tr>
+            <tr><th scope="row">Kirstenhof · 120 m</th><td class="num">0.14</td><td class="num">3,380</td><td class="num">2.6%</td><td class="num">3,878</td><td class="num">7.2%</td></tr>
+            <tr><th scope="row">Kirstenhof · 160 m</th><td class="num">0.12</td><td class="num">3,925</td><td class="num">3.3%</td><td class="num">4,227</td><td class="num">6.5%</td></tr>
+            <tr><th scope="row">Maitland Garden Village · 20 m</th><td class="num">0.20</td><td class="num">2,207</td><td class="num">1.4%</td><td class="num">2,354</td><td class="num">1.2%</td></tr>
+            <tr><th scope="row">Maitland Garden Village · 60 m</th><td class="num">0.15</td><td class="num">2,849</td><td class="num">2.1%</td><td class="num">3,225</td><td class="num">1.4%</td></tr>
+            <tr><th scope="row">Maitland Garden Village · 100 m</th><td class="num">0.15</td><td class="num">2,874</td><td class="num">2.2%</td><td class="num">3,225</td><td class="num">1.4%</td></tr>
+            <tr><th scope="row">Maitland Garden Village · 120 m</th><td class="num">0.13</td><td class="num">3,350</td><td class="num">2.6%</td><td class="num">3,861</td><td class="num">7.5%</td></tr>
+            <tr><th scope="row">Maitland Garden Village · 160 m</th><td class="num">0.11</td><td class="num">3,794</td><td class="num">3.1%</td><td class="num">4,126</td><td class="num">10.9%</td></tr>
+          </tbody></table></div>
+        </details>
+        <article class="learning-item is-insight"><h3>Reading these results</h3><p>The numbers are model estimates, and several choices make them optimistic for a real rooftop. The wind comes from a mesoscale model that smooths over individual buildings, the power-law profile does not capture flow separation over a roof, and the power coefficient is based on horizontal-axis turbines, which the study’s own assumptions register flags as optimistic for a VAWT. The comparison between sites, and the size of the spread between methods, are more robust than any single kWh figure.</p></article>
+      </div>
+    </section>
+
+    <section class="chapter" id="uncertainty" aria-labelledby="uncertainty-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">05</span><h2 id="uncertainty-title">Uncertainty &amp; cost</h2></div>
+      <div class="chapter-body">
+        <p>A single AEP figure hides how much it depends on the assumptions behind it. The study separates four sources of uncertainty, so that each can be identified on its own, and carries every one through the same chain to cost. An uncertainty result only counts if it is expressed in energy and LCOE.</p>
+        <figure class="chapter-figure">
+          <a href="../images/urban-wind-uncertainty-framework.svg" target="_blank" rel="noopener" aria-label="Open the uncertainty and economics framework diagram at full size in a new tab"><img src="../images/urban-wind-uncertainty-framework.svg" width="960" height="420" alt="Diagram: four uncertainty sources (parameter, model form, temporal resolution and data processing) feed a forward chain from wind-speed distribution to joint wind and turbulence, AEP, revenue and LCOE. Below, an inverse-design step sets a target LCOE and searches for turbine and cost combinations that meet it under all nine turbulence models." loading="lazy" decoding="async"></a>
+          <figcaption><strong>From uncertain inputs to cost</strong>The forward model turns wind into LCOE; the inverse design works backwards from a target LCOE. The dashed stage is built but its results are not yet published.</figcaption>
+        </figure>
+        <article class="learning-item"><h3>Monte Carlo energy yield</h3><p>Each iteration resamples the wind record with a moving-block bootstrap (keeping day-to-day structure), picks a reference height, perturbs the time-varying shear exponent, applies a power-curve bias and random availability, electrical and other losses, and records gross and net AEP. The output is a distribution summarised as P50 and P90, with Spearman rank correlations showing which inputs drive the spread.</p></article>
+        <article class="learning-item"><h3>Model-form uncertainty: nine turbulence models</h3><p>The IEC normal turbulence model was derived for open terrain, not cities. The workflow therefore swaps in eight alternatives—site-derived turbulence intensity, an empirical non-Gaussian model built from conditional distributions of standardised fluctuations, Kaimal, Mann-type and von Kármán spectra, ARMA and Markov time-series models, and phase-randomised empirical spectra—while holding the site, extrapolation, losses and economics fixed, so any difference in AEP or LCOE comes from the turbulence representation alone.</p></article>
+        <article class="learning-item"><h3>Sensitivity analysis</h3><p>One-at-a-time and best/worst-case studies vary I<sub>ref</sub>, the shear percentile, air density, reference height and losses. Variance-based Sobol indices (Jansen estimator) and an ANOVA decomposition rank the inputs by how much of the output variance each one explains, including interactions.</p></article>
+        <article class="learning-item"><h3>Target-LCOE inverse design</h3><p>Instead of asking what LCOE one turbine achieves, the inverse-design module asks which combinations of rotor size, rated power, aerodynamic performance, CAPEX and OPEX can meet a chosen target LCOE, using South African tariff profiles and rooftop loss defaults. It can solve directly for the CAPEX or annual OPEX ceiling, separates what is feasible under at least one turbulence model from what is robust under all of them, and traces each envelope value back to the candidate row that produced it.</p></article>
+      </div>
+    </section>
+
+    <section class="chapter" id="technical-learning" aria-labelledby="technical-learning-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">06</span><h2 id="technical-learning-title">Technical learning</h2></div>
+      <div class="chapter-body"><article class="learning-item"><h3>A high R² is not a good fit</h3><p>The Weibull fits reach R² of 0.91–0.96, yet the Kolmogorov–Smirnov and χ² tests reject them at every site and height. Correlation measures whether two curves move together; goodness-of-fit tests ask whether the data could have come from the distribution. Checking the energy consequence directly was more useful than either: the Weibull and time-series AEP differ by only 1.4–3.8% with a representative shear exponent, but by up to 10.9% with a time-varying one.</p></article><article class="learning-item"><h3>The shear exponent is not one number</h3><p>The mean exponent falls with height—from 0.12 at 20 m to 0.04 at 160 m at Soet Water, and from 0.23 to 0.12 at Kirstenhof—so a single power law cannot describe the whole profile. Extrapolating from a higher source height therefore predicts systematically more energy at 7 m. The spread between source heights is a bias with a physical cause, not random scatter, and the residential exponents are roughly double the coastal ones, as expected over rougher terrain.</p></article><article class="learning-item"><h3>When identical results are correct</h3><p>With a time-varying exponent, the 60 m and 100 m sources give exactly the same 7 m energy at every site. I traced this to the method rather than a bug: both use the exponent between 60 and 100 m, and extrapolating either end of the same power law lands on the same 7 m speed. It showed me that the choice of height pair defining α matters as much as the starting height.</p></article><article class="learning-item"><h3>Low hubs amplify every uncertainty</h3><p>A 7 m hub is 13–153 m below the measurements, so small errors in the exponent are magnified by the long extrapolation and then cubed by the power relationship. Turbulence models need the same care at low wind speeds: the IEC formula for turbulence intensity grows without bound as the mean wind speed approaches zero, so the low-speed end of the power curve needs explicit limits.</p></article></div>
+    </section>
+
+    <section class="chapter" id="soft-skills" aria-labelledby="soft-skills-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">07</span><h2 id="soft-skills-title">Soft skills &amp; working habits</h2></div>
+      <div class="chapter-body"><ul><li><strong>Turning a notebook into a toolkit.</strong> The analysis began as one long notebook. Moving interpolation, Weibull fitting, power density, shear comparison and economics into separate modules made each step testable and reusable, and let the notebook read as a pipeline in the order the argument is made.</li><li><strong>Keeping assumptions visible.</strong> Each study records an assumptions register: data source, turbulence model, air density, loss factors and where each value comes from. When a result looks surprisingly good or bad, that register is the first thing to check, and it makes the work easier for a reviewer to challenge.</li><li><strong>Reproducibility and runtime.</strong> Fixed random seeds, an autosave that exports every table to CSV, Excel and HTML, and named presets for broad, conservative and optimistic searches let me rerun a study and compare it without rebuilding the setup each time.</li><li><strong>Writing for the reader of the result.</strong> Each analysis block has a plain-language guide to reading its tables and figures, including what a result does not show—for example, that a feasible-solution count is not evidence that a turbulence model is correct.</li></ul></div>
+    </section>
+
+    <section class="chapter" id="progress-log" aria-labelledby="progress-log-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">08</span><h2 id="progress-log-title">Detailed updates</h2></div>
+      <div class="chapter-body"><p class="progress-intro">A record of the documented work from March to April 2026, taken from the project’s version history.</p><article class="log-entry" id="log-1"><time class="log-date" datetime="2026-03">11–21 March 2026</time><h3>From measured wind to a first energy estimate</h3><p>The first commits loaded the multi-height site data, added more Cape Town locations, and built the statistics on AEP results. Weibull probability plots, goodness-of-fit metrics and empirical power density followed, with a first Monte Carlo model of shear uncertainty.</p><p class="log-takeaway">Learning: check a distribution against the quantity that matters—energy—not only against fit statistics.</p></article><article class="log-entry" id="log-2"><time class="log-date" datetime="2026-03-31">31 March 2026</time><h3>Testing the shear assumption</h3><p>I compared representative and time-varying shear exponents, quantified how far each source height deviates from the site mean, and ran one-at-a-time studies of shear percentiles with pointwise and scalar turbulence intensity. Interpolation, labelling, Weibull and power-density code moved out of the notebook into modules, and solution envelopes were added for LCOE inputs.</p><p class="log-takeaway">Learning: an extrapolation method can be checked for internal consistency even without measurements at the target height.</p></article><article class="log-entry" id="log-3"><time class="log-date" datetime="2026-04-02">2 April 2026</time><h3>From energy to cost: target-LCOE envelopes</h3><p>The VAWT inverse-design module and worked examples were added. It runs every turbulence model for each turbine candidate, reuses cached AEP across economic combinations, and reports feasible, closest and model-robust solutions.</p><p class="log-takeaway">Learning: asking “what would have to be true to meet the target?” is often more useful for a feasibility decision than a single forward estimate.</p></article><article class="log-entry" id="log-4"><time class="log-date" datetime="2026-04">17–20 April 2026</time><h3>A reproducible, pipeline-ordered notebook</h3><p>The analysis was consolidated into a cleaned notebook ordered as target-LCOE envelope, wind resource, turbulence, power curve, AEP and economics. Every table is now saved as CSV, Excel and HTML, the search presets were tuned, and the Python requirements were pinned.</p><p class="log-takeaway">Next evidence: rerun the uncertainty and target-LCOE studies on the base coastal, residential and industrial sites and publish the results.</p></article></div>
+    </section>
+
+    <section class="chapter" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">09</span><h2 id="deliverables-title">Deliverables</h2></div>
+      <div class="chapter-body"><div class="table-wrap" role="region" aria-label="Project deliverables" tabindex="0"><table><caption>Status recorded from the project repository. Source code and results remain subject to review and validation.</caption><thead><tr><th scope="col">Deliverable</th><th scope="col">Status</th><th scope="col">What it contains</th></tr></thead><tbody><tr><th scope="row">Wind-resource &amp; AEP workflow</th><td><span class="deliverable-status">Source prepared</span></td><td>Data preparation, time interpolation, Weibull and alternative distribution fits, shear extrapolation, turbulence-adjusted power curves and AEP.</td></tr><tr><th scope="row">Results for three Cape Town sites</th><td><span class="deliverable-status">Results recorded</span></td><td>Wind profiles, distribution fit quality, power density and 7 m energy yield from five source heights under two shear treatments.</td></tr><tr><th scope="row">Uncertainty toolkit</th><td><span class="deliverable-status">Source prepared</span></td><td>Monte Carlo AEP with bootstrap resampling, nine turbulence models, one-at-a-time, Sobol and ANOVA sensitivity analysis.</td></tr><tr><th scope="row">VAWT target-LCOE inverse design</th><td><span class="deliverable-status">Source prepared</span></td><td>Tariff and loss defaults, CAPEX/OPEX solving, feasible and robust envelopes, provenance tables and search presets.</td></tr><tr><th scope="row">Uncertainty &amp; cost results</th><td><span class="deliverable-status">Planned</span></td><td>P50/P90 energy, dominant uncertainty drivers and feasible LCOE envelopes for the base sites.</td></tr></tbody></table></div></div>
+    </section>
+    <section class="next-block" aria-labelledby="next-title"><h2 id="next-title">Next focus</h2><p>Run and publish the Monte Carlo, sensitivity and target-LCOE studies for the coastal, residential and industrial base sites. Replace the horizontal-axis power-coefficient assumption with VAWT-specific performance data, and compare the 7 m estimates with wind measured at roof height.</p><div class="related"><a href="solar_battery.html">Explore another energy project <span aria-hidden="true">↗</span></a><a href="../updates.html#urban-wind">Back to the update note <span aria-hidden="true">↗</span></a><a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a></div></section>
+    <p class="contact-note">Interested in this project or a collaboration? <a href="mailto:bongani14d@gmail.com">Get in touch ↗</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span data-year>2026</span> Bongani Dindi</p>
+      <ul class="footer-links">
+        <li><a href="mailto:bongani14d@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/bongani-dindi14" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="../BONGANI_DINDI_CV.pdf" download>CV</a></li>
+        <li><a href="../index.html#projects">Back to the portfolio ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
