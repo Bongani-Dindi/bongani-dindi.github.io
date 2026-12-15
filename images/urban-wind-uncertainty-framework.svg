@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d">
-<title id="t">Uncertainty and economics framework</title><desc id="d">Four separate uncertainty sources (parameter, model form, temporal resolution and data processing) are propagated through the chain from wind-speed distribution to joint wind and turbulence, energy yield, revenue and LCOE. The inverse-design study then solves backwards from a target LCOE for the turbine and cost combinations that remain feasible under each of nine turbulence models.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d">
+<title id="t">Uncertainty and economics framework</title><desc id="d">Four separate uncertainty sources (parameter, model form, temporal resolution and data processing) are propagated through the chain from wind-speed distribution to joint wind and turbulence, energy yield, revenue and LCOE. The inverse-design study then solves backwards from a target LCOE for the turbine and cost combinations that meet it under each turbulence model. Parameter and model-form uncertainty and the inverse design have recorded results; temporal resolution and data processing are built but not yet run.</desc>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#111111"/></marker><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60646b"/></marker></defs>
-<rect width="960" height="420" fill="#f7f7f5"/>
+<rect width="960" height="440" fill="#f7f7f5"/>
 <text x="30" y="34" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >UNCERTAINTY IS CARRIED THROUGH TO COST</text>
-<rect x="30" y="56" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<rect x="30" y="56" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="44" y="83" font-family="Georgia,'Times New Roman',serif" font-size="15.5" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Parameter</text>
-<text x="44" y="104" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Iref, shear, air density, losses</text>
+<text x="44" y="104" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Shear percentile, reference height</text>
 <path d="M294 88.0 H318" stroke="#111111" stroke-width="1.2"/>
-<rect x="30" y="134" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<rect x="30" y="134" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2" />
 <text x="44" y="161" font-family="Georgia,'Times New Roman',serif" font-size="15.5" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Model form</text>
-<text x="44" y="182" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >9 turbulence models compared</text>
+<text x="44" y="182" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >9 turbulence models; TI method</text>
 <path d="M294 166.0 H318" stroke="#111111" stroke-width="1.2"/>
-<rect x="30" y="212" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<rect x="30" y="212" width="262" height="64" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text x="44" y="239" font-family="Georgia,'Times New Roman',serif" font-size="15.5" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Temporal resolution</text>
 <text x="44" y="260" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >30-min averages vs finer series</text>
 <path d="M294 244.0 H318" stroke="#111111" stroke-width="1.2"/>
-<rect x="30" y="290" width="262" height="64" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<rect x="30" y="290" width="262" height="64" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text x="44" y="317" font-family="Georgia,'Times New Roman',serif" font-size="15.5" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Data processing</text>
 <text x="44" y="338" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Interpolation &amp; disaggregation</text>
 <path d="M294 322.0 H318" stroke="#111111" stroke-width="1.2"/>
@@ -43,9 +43,13 @@
 <text x="348" y="106" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >FORWARD MODEL</text>
 <path d="M878.0 190 V258" stroke="#111111" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arr)"/>
 <text x="868.0" y="229.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="end" letter-spacing="0" >Set a target</text>
-<rect x="348" y="262" width="580" height="118" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="348" y="262" width="580" height="118" fill="#fff" stroke="#111111" stroke-width="1.2"/>
 <text x="364" y="288" font-family="Arial,Helvetica,sans-serif" font-size="10.5" fill="#60646b" font-weight="normal" text-anchor="start" letter-spacing="1.6" >INVERSE DESIGN</text>
 <text x="364" y="316" font-family="Georgia,'Times New Roman',serif" font-size="16" fill="#111111" font-weight="bold" text-anchor="start" letter-spacing="0" >Which turbines and costs can meet a target LCOE?</text>
 <text x="364" y="340" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Search rotor size, rated power, performance, CAPEX and OPEX; keep the</text>
-<text x="364" y="358" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >combinations that meet it, and report where all nine turbulence models agree.</text>
+<text x="364" y="358" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >combinations that meet it, and report where the turbulence models agree.</text>
+<rect x="30" y="412" width="22" height="12" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<text x="60" y="422" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Results shown on this page</text>
+<rect x="250" y="412" width="22" height="12" fill="#fff" stroke="#60646b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="280" y="422" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Built, not yet run</text>
 </svg>

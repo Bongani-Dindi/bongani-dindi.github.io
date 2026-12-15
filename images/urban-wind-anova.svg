@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 266" width="900" height="266" role="img" aria-labelledby="t d">
+<title id="t">Share of the main-effect variance in net energy explained by each input</title><desc id="d">A variance decomposition of the notebook&#x27;s shear scenario study for a 5 kW test turbine at Epping Industria attributes 88.9 percent of the main-effect variance in net annual energy to the shear exponent percentile, 11.1 percent to the reference height, and 0.02 percent to the choice between a scalar and a pointwise turbulence intensity.</desc>
+<rect width="900" height="266" fill="#ffffff"/>
+<text x="246.0" y="69.0" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#111111" text-anchor="end" font-weight="normal" >Shear exponent percentile</text>
+<path d="M262 53.0 H700.5 a4 4 0 0 1 4 4 V71.0 a4 4 0 0 1 -4 4 H262 Z" fill="#60646b"/>
+<text x="714.5" y="69.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >88.9%</text>
+<text x="246.0" y="121.0" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#111111" text-anchor="end" font-weight="normal" >Reference height</text>
+<path d="M262 105.0 H313.4 a4 4 0 0 1 4 4 V123.0 a4 4 0 0 1 -4 4 H262 Z" fill="#60646b"/>
+<text x="327.4" y="121.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >11.1%</text>
+<text x="246.0" y="173.0" font-family="Arial,Helvetica,sans-serif" font-size="13.5" fill="#111111" text-anchor="end" font-weight="normal" >Turbulence-intensity method</text>
+<rect x="262" y="157.0" width="1.5" height="22" fill="#60646b"/>
+<text x="272.1" y="173.0" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#111111" text-anchor="start" font-weight="bold" >0.02%</text>
+<path d="M262 40 V202" stroke="#60646b" stroke-width="1"/>
+<path d="M262.0 202 v5" stroke="#60646b" stroke-width="1"/>
+<text x="262.0" y="224.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >0%</text>
+<path d="M386.5 202 v5" stroke="#60646b" stroke-width="1"/>
+<text x="386.5" y="224.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >25%</text>
+<path d="M511.0 202 v5" stroke="#60646b" stroke-width="1"/>
+<text x="511.0" y="224.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >50%</text>
+<path d="M635.5 202 v5" stroke="#60646b" stroke-width="1"/>
+<text x="635.5" y="224.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >75%</text>
+<path d="M760.0 202 v5" stroke="#60646b" stroke-width="1"/>
+<text x="760.0" y="224.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal" >100%</text>
+<text x="511.0" y="250.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal" >Share of main-effect variance in net annual energy</text>
+</svg>
