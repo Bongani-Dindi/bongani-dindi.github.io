@@ -35,7 +35,7 @@
         <h1 id="page-title">Bearing misalignment FEA</h1><p class="lead">Using finite element analysis to compare how a split polymer bearing carries load when it is aligned and when it is slightly tilted.</p><span class="status">Simulation study</span>
         <span class="reviewed">Notebook updated <time datetime="2026-12-24">24 December 2026</time></span>
       </div><figure><a href="../images/bearing-fea-model.webp" target="_blank" rel="noopener" aria-label="Open the AI-generated 3D model at full size in a new tab"><img src="../images/bearing-fea-model.webp" width="1600" height="1000" alt="AI-generated 3D model of a square tube passing through a black spoked split bearing in a bolted metal housing" fetchpriority="high" decoding="async"></a><figcaption>Note: this 3D model is AI generated. The original bearing could not be shown for confidentiality reasons.</figcaption></figure></div>
-      <dl class="project-facts"><div><dt>My role</dt><dd>Study design, simulation, result checks &amp; reporting</dd></div><div><dt>Tools &amp; methods</dt><dd>Autodesk Fusion, Python, contact FEA &amp; beam theory</dd></div><div><dt>Focus</dt><dd>Clearance, contact &amp; load path under misalignment</dd></div></dl>
+      <dl class="project-facts"><div><dt>My role</dt><dd>Study design, simulation, result checks &amp; reporting</dd></div><div><dt>Tools &amp; methods</dt><dd>Autodesk Fusion, contact FEA &amp; beam theory</dd></div><div><dt>Focus</dt><dd>Clearance, contact &amp; load path under misalignment</dd></div></dl>
     </section>
     <nav class="contents" aria-label="On this page"><span class="meta-label">On this page</span><ul><li><a href="#overview">The project</a></li><li><a href="#project-views">Project views</a></li><li><a href="#goals">Goals</a></li><li><a href="#method">Method</a></li><li><a href="#checks">Checks</a></li><li><a href="#technical-learning">Technical learning</a></li><li><a href="#soft-skills">Soft skills</a></li><li><a href="#deliverables">Deliverables</a></li></ul></nav>
     <section class="chapter" id="overview" aria-labelledby="overview-title">
@@ -75,7 +75,7 @@
       <div class="chapter-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="method-title">Method</h2></div>
       <div class="chapter-body">
         <ol>
-          <li><strong>Geometry.</strong> Four parts in each model: the upper and lower bearing halves, the collar and a short length of tube. A parametric Python script builds the bearing in Fusion at a chosen size and angle.</li>
+          <li><strong>Geometry.</strong> I built a 3D model in Fusion with four parts: the upper and lower bearing halves, the collar and a short length of tube.</li>
           <li><strong>Materials.</strong> Linear elastic properties for every part, taken from certificates, tests and published values where available. Anything else was recorded as an assumption.</li>
           <li><strong>Contact.</strong> Separation contact with friction, so that surfaces can touch, slide and part but not pass through each other.</li>
           <li><strong>Loading.</strong> The same tube movement in every model, equal to the running clearance of the aligned bearing. An aligned bearing should only just make contact, so any large load comes from the tilt.</li>
@@ -87,8 +87,8 @@
     <section class="chapter" id="checks" aria-labelledby="checks-title">
       <div class="chapter-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="checks-title">Checks on the results</h2></div>
       <div class="chapter-body">
-        <p>A contact model can solve without errors and still be wrong, so I checked each result before using it.</p>
-        <article class="learning-item"><h3>Force balance</h3><p>The forces at the tube and collar have to balance the weight of the parts. I used this to decide which runs could be trusted. One did not balance, so I treated it as indicative only and kept it out of the conclusions.</p></article>
+        <p>These are the main checks behind the results.</p>
+        <article class="learning-item"><h3>Force balance</h3><p>The forces at the tube and collar have to balance the weight of the parts. I used this to decide which results to rely on.</p></article>
         <article class="learning-item"><h3>Constraints</h3><p>An early run had the movement applied to only one end of the tube. I found the error, corrected it and ran the model again.</p></article>
         <article class="learning-item"><h3>Contact sensitivity</h3><p>I solved one case with two different contact set-ups. The loads came out quite different, so I based the conclusions on the lower one.</p></article>
         <article class="learning-item"><h3>Clearance and peak locations</h3><p>I measured the clearances from the 3D geometry, separately from the simulation. I also viewed each stress peak from opposite sides to confirm which surface it was on.</p></article>
@@ -97,10 +97,11 @@
     <section class="chapter" id="technical-learning" aria-labelledby="technical-learning-title">
       <div class="chapter-heading"><span class="section-number" aria-hidden="true">05</span><h2 id="technical-learning-title">Technical learning</h2></div>
       <div class="chapter-body">
-        <article class="learning-item"><h3>Choosing what to control</h3><p>Setting the movement and reading off the load made the models directly comparable. With a set load, I would have been comparing how far each bearing moved instead. Deciding which quantity to fix was the most important choice in the study.</p></article>
-        <article class="learning-item"><h3>Clearance is geometry</h3><p>Tilting a wide collar uses up more clearance than tilting a narrow one by the same angle. A wider bearing can therefore be more sensitive to pitch, and extra width is not automatically safer.</p></article>
-        <article class="learning-item"><h3>Contact and stress concentration</h3><p>Misalignment turns spread contact into edge contact, which raises the local pressure. Sharp changes in shape raise the local stress as well. Peaks at corners and contact edges depend on the mesh, so I used them only to compare models.</p></article>
-        <article class="learning-item"><h3>Limits of a linear material</h3><p>A linear elastic polymer keeps gaining stress long after a real one would yield. Above the yield point, the model shows where stress concentrates, not its true value. Creep, fatigue, wear, ageing and high temperature were outside this study.</p></article>
+        <article class="learning-item"><h3>Misalignment creates its own load</h3><p>An aligned bearing can absorb a small tube movement because it has clearance. Once a tilt uses that clearance up, the same movement squeezes the bearing instead. The load then comes from blocked movement, and for a set movement a stiffer material carries more of it. A stiffer part is therefore not always the fix. Restoring the alignment or the clearance deals with the cause.</p></article>
+        <article class="learning-item"><h3>Width, clearance and tilt are one design decision</h3><p>When a bearing is tipped, the clearance it loses grows with both the angle and the width. The same small tilt costs a wide bearing more than a narrow one, so extra width is not automatically safer. The three are best chosen together.</p></article>
+        <article class="learning-item"><h3>The direction of the tilt matters</h3><p>Yaw brings the bearing into contact at its sides, while pitch brings it into contact at its top and bottom edges. A single misalignment angle does not say where the load will go, so I studied the two directions separately.</p></article>
+        <article class="learning-item"><h3>What you hold constant decides what you can see</h3><p>I gave every model the same movement and read off the load. If I had applied the same load instead, the extra load caused by the tilt would have been hidden by the set-up. Choosing which quantity to fix was the most important decision in the study.</p></article>
+        <article class="learning-item"><h3>Peak stress is often the least reliable number</h3><p>Peaks at sharp corners and contact edges depend on the mesh, and a linear elastic polymer keeps gaining stress long after a real one would yield. I used peaks only to compare models, and looked at how the contact and load path changed. Creep, fatigue, wear, ageing and high temperature were outside this study.</p></article>
       </div>
     </section>
     <section class="chapter" id="soft-skills" aria-labelledby="soft-skills-title">
