@@ -34,7 +34,7 @@
       <div class="hero-grid"><div>
         <h1 id="page-title">Bearing misalignment FEA</h1><p class="lead">Using finite element analysis to compare how a split polymer bearing carries load when it is aligned and when it is slightly tilted.</p><span class="status">Simulation study</span>
         <span class="reviewed">Notebook updated <time datetime="2026-12-24">24 December 2026</time></span>
-      </div><figure><a href="../images/bearing-fea-model.webp" target="_blank" rel="noopener" aria-label="Open the illustrative 3D model at full size in a new tab"><img src="../images/bearing-fea-model.webp" width="1600" height="1000" alt="Illustrative 3D model of a round tube passing through a spoked split bearing in a bolted pillow-block housing" fetchpriority="high" decoding="async"></a><figcaption>Illustrative 3D model made for this page. It is a different design from the bearing in the study.</figcaption></figure></div>
+      </div><figure><a href="../images/bearing-fea-model.webp" target="_blank" rel="noopener" aria-label="Open the AI-generated 3D model at full size in a new tab"><img src="../images/bearing-fea-model.webp" width="1600" height="1000" alt="AI-generated 3D model of a square tube passing through a black spoked split bearing in a bolted metal housing" fetchpriority="high" decoding="async"></a><figcaption>Note: this 3D model is AI generated. The original bearing could not be shown for confidentiality reasons.</figcaption></figure></div>
       <dl class="project-facts"><div><dt>My role</dt><dd>Study design, simulation, result checks &amp; reporting</dd></div><div><dt>Tools &amp; methods</dt><dd>Autodesk Fusion, Python, contact FEA &amp; beam theory</dd></div><div><dt>Focus</dt><dd>Clearance, contact &amp; load path under misalignment</dd></div></dl>
     </section>
     <nav class="contents" aria-label="On this page"><span class="meta-label">On this page</span><ul><li><a href="#overview">The project</a></li><li><a href="#project-views">Project views</a></li><li><a href="#goals">Goals</a></li><li><a href="#method">Method</a></li><li><a href="#checks">Checks</a></li><li><a href="#technical-learning">Technical learning</a></li><li><a href="#soft-skills">Soft skills</a></li><li><a href="#deliverables">Deliverables</a></li></ul></nav>
@@ -43,16 +43,16 @@
       <div class="chapter-body">
         <p>A plain bearing needs a small running clearance so that it can turn freely. If the tube sits at a slight angle, that clearance closes on one side, and a movement the bearing would normally absorb starts to squeeze it instead. This study uses finite element analysis (FEA) to compare the two situations.</p>
         <p>The bearing is a split design: two polymer halves grip a tube and turn inside a fixed metal collar. I modelled a wide and a narrow version, each aligned and then tilted in two directions: yaw, about the vertical axis, and pitch, about the horizontal cross axis.</p>
-        <p>This page covers the method and what I learned from it. The real design, material data and numerical results are confidential, so they are left out. The 3D model and mesh shown here are a generic bearing made for illustration.</p>
+        <p>This page covers the method and what I learned from it. The real design, material data and numerical results are confidential, so they are left out. The 3D model and mesh shown here are AI generated, because images of the original bearing could not be used for confidentiality reasons.</p>
       </div>
     </section>
     <section class="project-views" id="project-views" aria-labelledby="project-views-title">
       <h2 id="project-views-title">Project views</h2>
-      <p>An illustrative mesh, and a simplified sketch of the idea being tested. Select an image to view it at full size.</p>
+      <p>An AI-generated mesh, and a simplified sketch of the idea being tested. Select an image to view it at full size.</p>
       <div class="project-gallery">
         <figure>
-          <a href="../images/bearing-fea-mesh.webp" target="_blank" rel="noopener" aria-label="Open the illustrative mesh at full size in a new tab"><img src="../images/bearing-fea-mesh.webp" width="1600" height="1000" alt="Illustrative finite element mesh on the generic bearing, finer on the bearing halves than on the housing" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Illustrative mesh</strong>A solid-element mesh of the generic model, with smaller elements on the bearing halves than on the housing. It is not the mesh used in the study.</figcaption>
+          <a href="../images/bearing-fea-mesh.webp" target="_blank" rel="noopener" aria-label="Open the AI-generated mesh at full size in a new tab"><img src="../images/bearing-fea-mesh.webp" width="1600" height="1000" alt="AI-generated finite element mesh on the same bearing model, finer on the bearing halves than on the housing" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Example mesh</strong>AI generated, with smaller elements on the bearing halves than on the housing. The original mesh could not be shown for confidentiality reasons.</figcaption>
         </figure>
         <figure>
           <a href="../images/bearing-fea-misalignment.svg" target="_blank" rel="noopener" aria-label="Open the misalignment sketch at full size in a new tab"><img src="../images/bearing-fea-misalignment.svg" width="960" height="600" alt="Two generic side views: an aligned bearing with an even gap inside its collar, and a tilted bearing touching the collar at two opposite edges" loading="lazy" decoding="async"></a>
