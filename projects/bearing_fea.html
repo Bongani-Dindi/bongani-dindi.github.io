@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bearing misalignment FEA – Bongani Dindi</title>
+  <meta name="description" content="Using finite element analysis to compare how a split polymer bearing carries load when it is aligned and when it is slightly tilted. Method, checks, technical learning, soft skills and deliverables.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bearing misalignment FEA – Bongani Dindi">
+  <meta property="og:description" content="Using finite element analysis to compare how a split polymer bearing carries load when it is aligned and when it is slightly tilted.">
+  <meta property="og:url" content="https://bongani-dindi.github.io/projects/bearing_fea.html">
+  <meta property="og:image" content="https://bongani-dindi.github.io/images/bearing-fea-model.webp">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><strong>Bongani Dindi</strong><br><small>Mechanical Engineering • UCT ’26</small></a>
+      <div class="nav-links"><a href="../index.html#projects" aria-current="true">Projects</a><a href="../updates.html">Updates</a><a href="../about.html">About me</a><a href="../index.html#skills">Skills</a><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a></div>
+    </nav>
+  </div></header>
+  <main class="container" id="main" tabindex="-1">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#projects">All projects</a><span aria-hidden="true">/</span><span aria-current="page">Bearing misalignment FEA</span></nav>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Project notebook 06 · Mechanical analysis · Engineering</p>
+      <div class="hero-grid"><div>
+        <h1 id="page-title">Bearing misalignment FEA</h1><p class="lead">Using finite element analysis to compare how a split polymer bearing carries load when it is aligned and when it is slightly tilted.</p><span class="status">Simulation study</span>
+        <span class="reviewed">Notebook updated <time datetime="2026-12-24">24 December 2026</time></span>
+      </div><figure><a href="../images/bearing-fea-model.webp" target="_blank" rel="noopener" aria-label="Open the illustrative 3D model at full size in a new tab"><img src="../images/bearing-fea-model.webp" width="1600" height="1000" alt="Illustrative 3D model of a round tube passing through a spoked split bearing in a bolted pillow-block housing" fetchpriority="high" decoding="async"></a><figcaption>Illustrative 3D model made for this page. It is a different design from the bearing in the study.</figcaption></figure></div>
+      <dl class="project-facts"><div><dt>My role</dt><dd>Study design, simulation, result checks &amp; reporting</dd></div><div><dt>Tools &amp; methods</dt><dd>Autodesk Fusion, Python, contact FEA &amp; beam theory</dd></div><div><dt>Focus</dt><dd>Clearance, contact &amp; load path under misalignment</dd></div></dl>
+    </section>
+    <nav class="contents" aria-label="On this page"><span class="meta-label">On this page</span><ul><li><a href="#overview">The project</a></li><li><a href="#project-views">Project views</a></li><li><a href="#goals">Goals</a></li><li><a href="#method">Method</a></li><li><a href="#checks">Checks</a></li><li><a href="#technical-learning">Technical learning</a></li><li><a href="#soft-skills">Soft skills</a></li><li><a href="#deliverables">Deliverables</a></li></ul></nav>
+    <section class="chapter" id="overview" aria-labelledby="overview-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="overview-title">The project</h2></div>
+      <div class="chapter-body">
+        <p>A plain bearing needs a small running clearance so that it can turn freely. If the tube sits at a slight angle, that clearance closes on one side, and a movement the bearing would normally absorb starts to squeeze it instead. This study uses finite element analysis (FEA) to compare the two situations.</p>
+        <p>The bearing is a split design: two polymer halves grip a tube and turn inside a fixed metal collar. I modelled a wide and a narrow version, each aligned and then tilted in two directions: yaw, about the vertical axis, and pitch, about the horizontal cross axis.</p>
+        <p>This page covers the method and what I learned from it. The real design, material data and numerical results are confidential, so they are left out. The 3D model and mesh shown here are a generic bearing made for illustration.</p>
+      </div>
+    </section>
+    <section class="project-views" id="project-views" aria-labelledby="project-views-title">
+      <h2 id="project-views-title">Project views</h2>
+      <p>An illustrative mesh, and a simplified sketch of the idea being tested. Select an image to view it at full size.</p>
+      <div class="project-gallery">
+        <figure>
+          <a href="../images/bearing-fea-mesh.webp" target="_blank" rel="noopener" aria-label="Open the illustrative mesh at full size in a new tab"><img src="../images/bearing-fea-mesh.webp" width="1600" height="1000" alt="Illustrative finite element mesh on the generic bearing, finer on the bearing halves than on the housing" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Illustrative mesh</strong>A solid-element mesh of the generic model, with smaller elements on the bearing halves than on the housing. It is not the mesh used in the study.</figcaption>
+        </figure>
+        <figure>
+          <a href="../images/bearing-fea-misalignment.svg" target="_blank" rel="noopener" aria-label="Open the misalignment sketch at full size in a new tab"><img src="../images/bearing-fea-misalignment.svg" width="960" height="600" alt="Two generic side views: an aligned bearing with an even gap inside its collar, and a tilted bearing touching the collar at two opposite edges" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Why alignment matters</strong>A generic sketch, not the real geometry. Tilting the bearing turns an even gap into contact at two edges.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="chapter" id="goals" aria-labelledby="goals-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="goals-title">Project goals</h2></div>
+      <div class="chapter-body">
+        <ol>
+          <li><strong>Isolate the effect of misalignment.</strong> Build a comparison in which the angle is the only thing that changes between models.</li>
+          <li><strong>Follow the load path.</strong> See how the contact between the tube, bearing and collar changes when the assembly is tilted.</li>
+          <li><strong>Compare two bearing widths.</strong> Find out whether a wider bearing responds differently from a narrow one.</li>
+          <li><strong>Be clear about what the model can support.</strong> Separate results that can be relied on from those that are only indicative.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="chapter" id="method" aria-labelledby="method-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="method-title">Method</h2></div>
+      <div class="chapter-body">
+        <ol>
+          <li><strong>Geometry.</strong> Four parts in each model: the upper and lower bearing halves, the collar and a short length of tube. A parametric Python script builds the bearing in Fusion at a chosen size and angle.</li>
+          <li><strong>Materials.</strong> Linear elastic properties for every part, taken from certificates, tests and published values where available. Anything else was recorded as an assumption.</li>
+          <li><strong>Contact.</strong> Separation contact with friction, so that surfaces can touch, slide and part but not pass through each other.</li>
+          <li><strong>Loading.</strong> The same tube movement in every model, equal to the running clearance of the aligned bearing. An aligned bearing should only just make contact, so any large load comes from the tilt.</li>
+          <li><strong>Mesh.</strong> Second-order solid elements, refined on the bearing halves, with roughly 194,000 to 281,000 elements per model.</li>
+          <li><strong>Hand calculations.</strong> Continuous-beam theory for the tube, giving a reference bearing load, shear force, bending moment and deflection to set beside the simulations.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="chapter" id="checks" aria-labelledby="checks-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="checks-title">Checks on the results</h2></div>
+      <div class="chapter-body">
+        <p>A contact model can solve without errors and still be wrong, so I checked each result before using it.</p>
+        <article class="learning-item"><h3>Force balance</h3><p>The forces at the tube and collar have to balance the weight of the parts. I used this to decide which runs could be trusted. One did not balance, so I treated it as indicative only and kept it out of the conclusions.</p></article>
+        <article class="learning-item"><h3>Constraints</h3><p>An early run had the movement applied to only one end of the tube. I found the error, corrected it and ran the model again.</p></article>
+        <article class="learning-item"><h3>Contact sensitivity</h3><p>I solved one case with two different contact set-ups. The loads came out quite different, so I based the conclusions on the lower one.</p></article>
+        <article class="learning-item"><h3>Clearance and peak locations</h3><p>I measured the clearances from the 3D geometry, separately from the simulation. I also viewed each stress peak from opposite sides to confirm which surface it was on.</p></article>
+      </div>
+    </section>
+    <section class="chapter" id="technical-learning" aria-labelledby="technical-learning-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">05</span><h2 id="technical-learning-title">Technical learning</h2></div>
+      <div class="chapter-body">
+        <article class="learning-item"><h3>Choosing what to control</h3><p>Setting the movement and reading off the load made the models directly comparable. With a set load, I would have been comparing how far each bearing moved instead. Deciding which quantity to fix was the most important choice in the study.</p></article>
+        <article class="learning-item"><h3>Clearance is geometry</h3><p>Tilting a wide collar uses up more clearance than tilting a narrow one by the same angle. A wider bearing can therefore be more sensitive to pitch, and extra width is not automatically safer.</p></article>
+        <article class="learning-item"><h3>Contact and stress concentration</h3><p>Misalignment turns spread contact into edge contact, which raises the local pressure. Sharp changes in shape raise the local stress as well. Peaks at corners and contact edges depend on the mesh, so I used them only to compare models.</p></article>
+        <article class="learning-item"><h3>Limits of a linear material</h3><p>A linear elastic polymer keeps gaining stress long after a real one would yield. Above the yield point, the model shows where stress concentrates, not its true value. Creep, fatigue, wear, ageing and high temperature were outside this study.</p></article>
+      </div>
+    </section>
+    <section class="chapter" id="soft-skills" aria-labelledby="soft-skills-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">06</span><h2 id="soft-skills-title">Soft skills &amp; working habits</h2></div>
+      <div class="chapter-body">
+        <ul>
+          <li><strong>Framing the question.</strong> I turned a broad concern about alignment into a comparison that a model could answer, then gathered the drawings, certificates and test data it needed.</li>
+          <li><strong>Being open about uncertainty.</strong> I marked every input that a drawing, certificate or test did not confirm, so a reader can see what the results rest on.</li>
+          <li><strong>Claiming only what the evidence supports.</strong> The models show what misalignment would do if it were present. They do not predict a failure load or a service life, and I wrote the conclusions to say so.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="chapter" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="chapter-heading"><span class="section-number" aria-hidden="true">07</span><h2 id="deliverables-title">Deliverables</h2></div>
+      <div class="chapter-body">
+        <div class="table-wrap" role="region" aria-label="Project deliverables" tabindex="0"><table><caption>What the study produced.</caption><thead><tr><th scope="col">Deliverable</th><th scope="col">Status</th><th scope="col">What it contains</th></tr></thead><tbody><tr><th scope="row">3D models &amp; simulations</th><td><span class="deliverable-status">Completed</span></td><td>Wide and narrow bearings, each aligned, in yaw and in pitch.</td></tr><tr><th scope="row">Clearance &amp; beam calculations</th><td><span class="deliverable-status">Completed</span></td><td>Geometry checks and hand calculations made separately from the simulations.</td></tr><tr><th scope="row">Assumptions table</th><td><span class="deliverable-status">Prepared</span></td><td>Each modelling assumption and how it could influence the results.</td></tr><tr><th scope="row">Written analysis</th><td><span class="deliverable-status">Prepared</span></td><td>Method, results, interpretation and limitations. Confidential, so not available here.</td></tr></tbody></table></div>
+      </div>
+    </section>
+    <section class="next-block" aria-labelledby="next-title"><h2 id="next-title">Explore more work</h2><div class="related"><a href="thermal_stress.html">Explore the thermal-stress project <span aria-hidden="true">↗</span></a><a href="../updates.html#bearing-fea">Back to the update note <span aria-hidden="true">↗</span></a><a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a></div></section>
+    <p class="contact-note">Interested in this project or a collaboration? <a href="mailto:bongani14d@gmail.com">Get in touch ↗</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span data-year>2026</span> Bongani Dindi</p>
+      <ul class="footer-links">
+        <li><a href="mailto:bongani14d@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/bongani-dindi14" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="../BONGANI_DINDI_CV.pdf" download>CV</a></li>
+        <li><a href="../index.html#projects">Back to the portfolio ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

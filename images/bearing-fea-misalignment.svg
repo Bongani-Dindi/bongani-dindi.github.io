@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="t d">
+<title id="t">How misalignment uses up bearing clearance</title><desc id="d">Two side views of a generic bearing inside a fixed collar, not to scale. Aligned: an even gap above and below the bearing. Misaligned: the tilted bearing touches the collar at two opposite edges.</desc>
+<rect width="960" height="600" fill="#f7f7f5"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#60646b">
+<text x="30" y="36" letter-spacing="1.6">GENERIC SIDE VIEW · NOT TO SCALE · TILT EXAGGERATED</text>
+</g>
+<line x1="480" y1="64" x2="480" y2="566" stroke="#e3e4e5"/>
+<g id="aligned">
+<text x="30" y="106" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="bold" fill="#111">Aligned</text>
+<g transform="translate(0 60)"><rect x="40" y="222" width="400" height="56" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<rect x="80" y="184" width="320" height="132" fill="#3e4248" stroke="#111" stroke-width="1.4"/>
+<rect x="110" y="140" width="260" height="30" fill="#c9ccd0" stroke="#111" stroke-width="1.4"/>
+<rect x="110" y="330" width="260" height="30" fill="#c9ccd0" stroke="#111" stroke-width="1.4"/>
+</g></g>
+<g id="misaligned">
+<text x="510" y="106" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="bold" fill="#111">Misaligned</text>
+<g transform="translate(0 60)"><g transform="rotate(-6 720 250)">
+<rect x="520" y="222" width="400" height="56" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<rect x="560" y="184" width="320" height="132" fill="#3e4248" stroke="#111" stroke-width="1.4"/>
+</g>
+<rect x="590" y="140" width="260" height="30" fill="#c9ccd0" stroke="#111" stroke-width="1.4"/>
+<rect x="590" y="330" width="260" height="30" fill="#c9ccd0" stroke="#111" stroke-width="1.4"/>
+<circle cx="850" cy="170" r="13" fill="none" stroke="#b3261e" stroke-width="3"/>
+<circle cx="590" cy="330" r="13" fill="none" stroke="#b3261e" stroke-width="3"/>
+</g></g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#3e4248">
+<text x="240" y="222" text-anchor="middle">Fixed collar</text>
+<text x="720" y="222" text-anchor="middle">Fixed collar</text>
+<text x="240" y="317" text-anchor="middle" fill="#fff">Bearing</text>
+<text x="420" y="317" text-anchor="middle" font-size="16">Tube</text>
+<text x="30" y="500">Even running clearance above and below.</text>
+<text x="30" y="530">The tube can move before anything touches.</text>
+<text x="510" y="500">The tilt has used up the clearance.</text>
+<text x="510" y="530">Load now passes through two small edges.</text>
+</g>
+</svg>
