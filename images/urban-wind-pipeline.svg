@@ -50,5 +50,5 @@
 <path d="M469 314.0 H490" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
 <path d="M701 314.0 H722" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
 <path d="M828.0 190 V220.0 H132.0 V248" fill="none" stroke="#111111" stroke-width="1.4" marker-end="url(#arr)"/>
-<text x="30" y="408" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Every stage has results on this page, from one recorded notebook run (run_01, April 2026).</text>
+<text x="30" y="408" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#3e4248" font-weight="normal" text-anchor="start" letter-spacing="0" >Every stage has results on this page, from recorded notebook runs in April and December 2026.</text>
 </svg>

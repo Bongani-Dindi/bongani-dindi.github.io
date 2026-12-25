@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d">
+<title id="t">Annual energy at 7 m by source height, one average shear exponent per series</title><desc id="d">Annual energy at 7 m rises with the height the wind series is extrapolated from. Soet Water: 3,007 kWh a year from 20 m to 4,017 from 160 m, 34 percent more. Rondebosch: 967 kWh a year from 20 m to 1,848 from 160 m, 91 percent more. Epping Industria: 811 kWh a year from 20 m to 1,640 from 160 m, 102 percent more.</desc>
+<rect width="900" height="480" fill="#ffffff"/>
+<circle cx="98" cy="30" r="5" fill="#257de0"/>
+<text x="110.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal">Soet Water (coastal)</text>
+<circle cx="270.0" cy="30" r="5" fill="#f47230"/>
+<text x="282.0" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal">Rondebosch (residential)</text>
+<circle cx="470.4" cy="30" r="5" fill="#00b894"/>
+<text x="482.4" y="34.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="start" font-weight="normal">Epping Industria (industrial)</text>
+<path d="M92 410.0 H730" stroke="#e3e4e5" stroke-width="1"/>
+<text x="82.0" y="414.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal">0</text>
+<path d="M92 336.2 H730" stroke="#e3e4e5" stroke-width="1"/>
+<text x="82.0" y="340.2" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal">1,000</text>
+<path d="M92 262.4 H730" stroke="#e3e4e5" stroke-width="1"/>
+<text x="82.0" y="266.4" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal">2,000</text>
+<path d="M92 188.7 H730" stroke="#e3e4e5" stroke-width="1"/>
+<text x="82.0" y="192.7" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal">3,000</text>
+<path d="M92 114.9 H730" stroke="#e3e4e5" stroke-width="1"/>
+<text x="82.0" y="118.9" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="end" font-weight="normal">4,000</text>
+<text x="10.0" y="56.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal">Annual energy at 7 m (kWh/yr)</text>
+<path d="M167.1 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="167.1" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal">20 m</text>
+<path d="M317.2 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="317.2" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal">60 m</text>
+<path d="M467.3 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="467.3" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal">100 m</text>
+<path d="M542.4 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="542.4" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal">120 m</text>
+<path d="M692.5 410 v5" stroke="#60646b" stroke-width="1"/>
+<text x="692.5" y="432.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="middle" font-weight="normal">160 m</text>
+<text x="411.0" y="460.0" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#3e4248" text-anchor="middle" font-weight="normal">Height the wind series is extrapolated from</text>
+<path d="M167.1 188.2 L317.2 154.5 L467.3 152.3 L542.4 127.0 L692.5 113.7" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167.1" cy="188.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="317.2" cy="154.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="467.3" cy="152.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="542.4" cy="127.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.5" cy="113.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M167.1 338.7 L317.2 316.6 L467.3 315.0 L542.4 294.1 L692.5 273.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167.1" cy="338.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="317.2" cy="316.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="467.3" cy="315.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="542.4" cy="294.1" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.5" cy="273.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M167.1 350.1 L317.2 332.0 L467.3 330.8 L542.4 310.0 L692.5 289.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167.1" cy="350.1" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="317.2" cy="332.0" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="467.3" cy="330.8" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="542.4" cy="310.0" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.5" cy="289.0" r="5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="155.1" y="192.2" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="end" font-weight="normal">3,007</text>
+<text x="155.1" y="342.7" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="end" font-weight="normal">967</text>
+<text x="155.1" y="357.7" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="end" font-weight="normal">811</text>
+<text x="704.5" y="117.7" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal">4,017  (+34%)</text>
+<text x="704.5" y="277.6" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal">1,848  (+91%)</text>
+<text x="704.5" y="293.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#111111" text-anchor="start" font-weight="normal">1,640  (+102%)</text>
+<text x="704.5" y="76.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#60646b" text-anchor="start" font-weight="normal">From 160 m (vs 20 m)</text>
+</svg>
